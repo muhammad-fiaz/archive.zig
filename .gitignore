@@ -17,7 +17,6 @@ zig-out/
 *.exp
 
 # IDE and editor files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -78,8 +77,6 @@ docs/.vitepress/cache/
 node_modules/
 
 # Environment files
-.env
-.env.local
 .env.*.local
 
 # Package manager files
@@ -106,3 +103,4 @@ bench/*.csv
 zig-cache/
 zig-out/
 zig-pkg/
+config.bat
